@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Roboto, Arial, "Helvetica Neue", Helvetica, system-ui, sans-serif;
+  --color-renwas-blue: #1D3C85;
+  --color-renwas-blue-dark: #142A60;
+  --color-renwas-blue-soft: #EFF3FB;
+  --color-renwas-orange: #EE6C2D;
+  --color-renwas-orange-dark: #D45619;
+  --color-renwas-orange-soft: #FFF3EC;
+}
+
+@layer base {
+  html {
+    font-family: Roboto, Arial, "Helvetica Neue", Helvetica, system-ui, sans-serif;
+    color: #111827;
+    background-color: #f4f6fa;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+
+@keyframes renwas-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+.animate-renwas-progress {
+  animation: renwas-progress 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes renwas-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-renwas-fade-in {
+  animation: renwas-fade-in 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-renwas-progress,
+  .animate-renwas-fade-in {
+    animation: none !important;
+  }
+}

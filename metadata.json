@@ -1,0 +1,6 @@
+{
+  "name": "LAPORAN RENWAS",
+  "description": "Aplikasi laporan kegiatan pengawasan harian offline buatan Gigih dengan export PDF sesuai format resmi DATA DUKUNG RENWAS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
